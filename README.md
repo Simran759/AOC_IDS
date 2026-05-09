@@ -426,6 +426,6 @@ If you find this code useful in your research, please cite the original AOC-IDS 
 
 ---
 
-# Author
-
-Enhanced implementation and research extension of AOC-IDS using residual attention-guided representation learning for adaptive online intrusion detection.
+# Presented By-
+    Simran 2023UCP1610
+    Kriti Bhatnagar 2023UCP1612
